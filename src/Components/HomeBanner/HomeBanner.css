@@ -1,0 +1,203 @@
+/* =========================================
+   HOME BANNER — ELITE PRODUCTION SLIDER
+========================================= */
+
+.homeBanner{
+  width:100%;
+  margin-top:32px;
+}
+
+
+/* ⭐ Controls banner width perception */
+.slick-list{
+  padding:0 clamp(8px, 2vw, 32px) !important;
+}
+
+
+/* ⭐ spacing between banners */
+.banner-slide{
+  padding:0 8px;
+}
+
+
+/* =========================================
+   BANNER IMAGE (MOST IMPORTANT SECTION)
+========================================= */
+
+.banner-slide img{
+
+  width:100%;
+
+aspect-ratio: clamp(16/8, 16/6.5, 16/5.5);
+
+  object-fit:cover;
+
+  border-radius:24px;
+
+  cursor:pointer;
+
+  transition:transform .35s ease,
+             box-shadow .35s ease;
+}
+
+
+/* ⭐ Hover ONLY on desktops */
+@media (hover:hover){
+
+  .banner-slide img:hover{
+
+    transform:scale(1.035);
+
+    box-shadow:
+      0 16px 38px rgba(0,0,0,.18);
+  }
+}
+
+
+/* =========================================
+   FIX SLICK HEIGHT BUG (VERY IMPORTANT)
+========================================= */
+
+.slick-track{
+  display:flex !important;
+}
+
+.slick-slide{
+  height:auto !important;
+}
+
+.slick-slide > div{
+  height:100%;
+}
+
+
+/* =========================================
+   DOTS — CLEAN & MODERN
+========================================= */
+
+.slick-dots{
+  bottom:-34px;
+}
+
+.slick-dots li button:before{
+  font-size:10px;
+  color:#c7c7c7;
+  opacity:1;
+}
+
+.slick-dots li.slick-active button:before{
+  color:#00a656;
+  transform:scale(1.15);
+}
+
+
+/* Remove arrows */
+.slick-prev,
+.slick-next{
+  display:none !important;
+}
+
+
+
+/* =========================================
+   🖥️ LARGE SCREENS
+========================================= */
+
+@media (min-width:1400px){
+
+  .slick-list{
+    padding:0 clamp(20px,5vw,120px) !important;
+  }
+
+  .banner-slide img{
+    border-radius:26px;
+  }
+}
+
+
+
+/* =========================================
+   💻 LAPTOP
+========================================= */
+
+@media (max-width:1200px){
+
+  .slick-list{
+    padding:0 clamp(10px,3vw,40px) !important;
+  }
+}
+
+
+
+/* =========================================
+   📱 TABLET
+========================================= */
+
+@media (max-width:768px){
+
+  .slick-list{
+    padding:0 18px !important;
+  }
+
+  .banner-slide{
+    padding:0 6px;
+  }
+
+  .banner-slide img{
+    border-radius:18px;
+  }
+}
+
+
+
+/* =========================================
+   📱 MOBILE
+========================================= */
+
+@media (max-width:480px){
+
+  .homeBanner{
+    margin-top:20px;
+  }
+
+  .slick-list{
+    padding:0 0px !important;
+  }
+
+  .banner-slide img{
+    border-radius:16px;
+  }
+}
+
+
+
+/* =========================================
+   📱 SMALL MOBILE
+========================================= */
+
+@media (max-width:380px){
+
+  .slick-list{
+    padding:0 0px !important;
+  }
+}
+@media (max-width:900px){
+
+  .slick-list{
+    padding:0 !important;
+  }
+
+  .banner-slide{
+    padding:0;
+  }
+}
+@media (max-width:1024px){
+
+  .slick-list{
+    padding:0 !important;
+  }
+
+  .banner-slide{
+    padding:0;
+  }
+}

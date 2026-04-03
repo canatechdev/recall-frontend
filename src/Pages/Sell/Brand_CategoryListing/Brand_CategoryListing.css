@@ -1,0 +1,206 @@
+/* ===============================
+   BRAND PAGE
+================================ */
+
+.brand-page{
+padding:clamp(40px,6vw,60px) clamp(15px,4vw,20px);
+margin:auto;
+max-width:1600px;
+width:100%;
+    background: linear-gradient(180deg, #f3fff3 0%, #ffffff 60%);overflow-x:hidden;
+}
+
+/* ===============================
+   HEADER
+================================ */
+
+.brand-header{
+text-align:center;
+max-width:900px;
+margin:0 auto clamp(25px,4vw,40px);
+}
+
+.brand-header h1{
+font-size:clamp(22px,3vw,34px);
+font-weight:700;
+color:#111827;
+margin-bottom:clamp(8px,1vw,12px);
+letter-spacing:-0.3px;
+line-height:1.2;
+}
+/* Used text */
+.used-text{
+color:#269e20;
+font-weight:700;
+}
+
+/* Category name */
+.category-text{
+color:#269e20;
+font-weight:700;
+}
+
+/* Best price gradient */
+.best-price-text{
+background: linear-gradient(90deg, #f2ff00, #a8e6a3);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+font-weight:700;
+}
+
+.brand-header p{
+color:#6b7280;
+font-size:clamp(13px,1.4vw,16px);
+margin-bottom:clamp(14px,2vw,18px);
+}
+
+.brand-subtitle{
+font-size:clamp(14px,1.6vw,18px);
+font-weight:500;
+color:#374151;
+position:relative;
+display:inline-block;
+padding:0 clamp(8px,1vw,12px);
+}
+
+/* decorative divider */
+
+.brand-subtitle::before,
+.brand-subtitle::after{
+content:"";
+position:absolute;
+top:50%;
+width:clamp(60px,8vw,120px);
+height:1px;
+background:#e5e7eb;
+}
+
+.brand-subtitle::before{
+right:100%;
+margin-right:12px;
+}
+
+.brand-subtitle::after{
+left:100%;
+margin-left:12px;
+}
+
+/* ===============================
+   BRAND GRID
+================================ */
+
+/* ===============================
+   BRAND GRID
+================================ */
+/* ===============================
+   BRAND GRID - DESKTOP
+================================ */
+
+.brand-grid{
+display:grid;
+grid-template-columns:repeat(6,170px);
+justify-content:center;
+
+gap:clamp(16px,2vw,28px);
+
+max-width:1200px;
+margin:auto;
+
+padding:clamp(10px,2vw,20px) 0;
+}
+
+
+/* ===============================
+   LARGE LAPTOP
+================================ */
+
+@media (max-width:1200px){
+
+.brand-grid{
+grid-template-columns:repeat(5,170px);
+}
+
+}
+
+
+/* ===============================
+   TABLET
+================================ */
+
+@media (max-width:992px){
+
+.brand-grid{
+grid-template-columns:repeat(5,150px);
+gap:10px;
+}
+
+}
+
+
+/* ===============================
+   SMALL TABLET
+================================ */
+
+@media (max-width:768px){
+
+.brand-grid{
+grid-template-columns:repeat(4,140px);
+gap:20px;
+}
+
+}
+
+
+/* ===============================
+   LARGE MOBILE
+================================ */
+
+@media (max-width:600px){
+
+.brand-grid{
+grid-template-columns:repeat(3,160px);
+gap:18px;
+}
+
+}
+
+
+/* ===============================
+   MOBILE
+================================ */
+
+@media (max-width:480px){
+
+.brand-grid{
+grid-template-columns:repeat(3,115px);
+gap:12px;
+}
+
+}
+
+
+/* ===============================
+   SMALL MOBILE
+================================ */
+
+@media (max-width:360px){
+
+.brand-grid{
+grid-template-columns:repeat(3,100px);
+gap:10px;
+}
+
+}
+/* ===============================
+   EXTRA SMALL MOBILE
+   (Galaxy S9+, small Android)
+================================ */
+
+@media (max-width:320px){
+
+.brand-grid{
+grid-template-columns:repeat(2,110px);
+gap:12px;
+}
+
+}

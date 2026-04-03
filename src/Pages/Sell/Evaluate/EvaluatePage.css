@@ -1,0 +1,346 @@
+/* ========================= */
+/* MAIN LAYOUT */
+/* ========================= */
+.eval-container {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  background: #f6f8fb;
+  min-height: 100vh;
+}
+
+/* LEFT */
+.eval-left {
+  flex: 2;
+}
+
+/* RIGHT */
+.eval-right {
+  flex: 1;
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  height: fit-content;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+.eval-header h2 {
+  color: #16a34a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.eval-header h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+
+/* ========================= */
+/* MODEL INFO */
+/* ========================= */
+.model-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.model-info img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+
+/* ========================= */
+/* BREADCRUMB */
+/* ========================= */
+.breadcrumb {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+
+/* ========================= */
+/* PROGRESS */
+/* ========================= */
+.progress-bar {
+  height: 5px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #16a34a;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+
+/* ========================= */
+/* QUESTION CARD */
+/* ========================= */
+.question-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  border: 1px solid #eee;
+}
+
+.question-card h3 {
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+
+.question-card p {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 15px;
+}
+
+
+/* ========================= */
+/* OPTIONS */
+/* ========================= */
+.options-grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.options-grid button {
+  padding: 12px 18px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+/* Hover */
+.options-grid button:hover {
+  border-color: #16a34a;
+  color: #16a34a;
+}
+
+/* Active */
+.options-grid button.active {
+  background: #e8f8f0;
+  border-color: #16a34a;
+  color: #16a34a;
+  font-weight: 500;
+}
+
+
+/* ========================= */
+/* RIGHT PANEL */
+/* ========================= */
+
+/* Price */
+.price-box {
+  background: #e8f8f0;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.price-box h2 {
+  color: #16a34a;
+}
+
+/* Summary */
+.summary-item {
+  border-left: 2px solid #e5e7eb;
+  padding-left: 12px;
+  margin-bottom: 18px;
+}
+
+.summary-item .q {
+  font-weight: 500;
+}
+
+.summary-item .a {
+  color: #777;
+  font-size: 14px;
+}
+
+
+/* ========================= */
+/* ✅ TABLET */
+/* ========================= */
+@media (max-width: 992px) {
+  .eval-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .eval-right {
+    order: -1;
+  }
+
+  .options-grid {
+    gap: 12px;
+  }
+}
+
+
+/* ========================= */
+/* ✅ MOBILE (MATCH YOUR UI) */
+/* ========================= */
+@media (max-width: 576px) {
+
+  .eval-container {
+    padding: 15px 10px;
+    gap: 15px;
+  }
+
+  /* HEADER */
+  .eval-header h3 {
+    font-size: 18px;
+  }
+
+  /* STACK EVERYTHING */
+  .eval-right {
+    order: -1;
+    padding: 15px;
+  }
+
+  /* QUESTION CARD STYLE LIKE IMAGE */
+  .question-card {
+    padding: 16px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+  }
+
+  /* STEP NUMBER STYLE */
+  .question-card h3::before {
+    content: attr(data-step);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    background: #d1fae5;
+    color: #16a34a;
+    border-radius: 50%;
+    font-size: 13px;
+    margin-right: 10px;
+    font-weight: 600;
+  }
+
+  /* OPTIONS FULL WIDTH LIKE MOBILE UI */
+  .options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .options-grid button {
+    width: 100%;
+    padding: 12px;
+    font-size: 13px;
+    text-align: center;
+    border-radius: 8px;
+  }
+
+  /* SINGLE COLUMN FOR SMALL */
+  @media (max-width: 400px) {
+    .options-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* MODEL IMAGE SMALL */
+  .model-info img {
+    width: 40px;
+    height: 40px;
+  }
+
+  /* PRICE BOX */
+  .price-box {
+    padding: 12px;
+  }
+
+  .price-box h2 {
+    font-size: 18px;
+  }
+
+  /* SUMMARY TEXT */
+  .summary-item .a {
+    font-size: 13px;
+  }
+}/* MOBILE FIX */
+@media (max-width: 576px) {
+
+  .eval-container {
+    flex-direction: column;
+  }
+
+  /* ❌ REMOVE THIS (old mistake) */
+  /* .eval-right { order: -1; } */
+
+  /* ✅ KEEP DEFAULT → goes to bottom */
+  .eval-right {
+    order: 0;
+    margin-top: 20px;
+  }
+
+}/* ========================= */
+/* PROCEED BUTTON */
+/* ========================= */
+.quote-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 6px 18px rgba(34, 197, 94, 0.25);
+}
+
+/* HOVER (DESKTOP) */
+.quote-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(34, 197, 94, 0.35);
+}
+
+/* ACTIVE CLICK */
+.quote-btn:active {
+  transform: scale(0.98);
+}
+
+/* DISABLED STATE */
+.quote-btn:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+
+/* ========================= */
+/* MOBILE STICKY BUTTON */
+/* ========================= */
+@media (max-width: 576px) {
+  .quote-btn {
+    position: sticky;
+    bottom: 10px;
+    z-index: 10;
+  }
+}

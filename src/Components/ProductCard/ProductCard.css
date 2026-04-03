@@ -1,0 +1,111 @@
+.product-card{
+  background:#fff;
+  border-radius:16px;
+  padding:16px;
+  cursor:pointer;
+
+  box-shadow:0 6px 18px rgba(0,0,0,.06);
+  transition:.25s;
+}
+
+.product-card:hover{
+  transform:translateY(-8px);
+}
+
+
+/* IMAGE */
+
+.image-wrapper{
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:180px;
+}
+
+.image-wrapper img{
+  max-height:160px;
+  object-fit:contain;
+}
+
+
+/* CONDITION BADGE */
+
+.condition-badge{
+  position:absolute;
+  top:8px;
+  left:8px;
+
+  background:#e8f5e9;
+  color:#2e7d32;
+
+  padding:4px 8px;
+  border-radius:6px;
+  font-size:12px;
+  font-weight:600;
+}
+
+
+/* INFO */
+
+.product-info{
+  margin-top:12px;
+}
+
+.product-name{
+  font-size:16px;
+  font-weight:700;
+}
+
+.specs{
+  font-size:13px;
+  color:#666;
+  margin:6px 0;
+}
+
+
+/* PRICE */
+
+.price-row{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.price{
+  font-size:18px;
+  font-weight:800;
+}
+
+.original{
+  text-decoration:line-through;
+  color:#888;
+  font-size:13px;
+}
+
+.discount{
+  color:#2e7d32;
+  font-size:13px;
+  font-weight:700;
+}
+
+
+/* RATING */
+
+.rating{
+  margin-top:6px;
+  font-size:13px;
+  color:#444;
+}
+.product-card{
+  text-decoration:none;
+  color:inherit;
+  display:block;
+}
+.product-card{
+  transition:0.25s;
+}
+
+.product-card:hover{
+  transform:translateY(-8px);
+}

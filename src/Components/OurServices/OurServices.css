@@ -1,0 +1,396 @@
+/* ===================================
+   SERVICES SECTION — PRODUCTION UI
+=================================== */
+
+.services-wrapper{
+width:100%;
+position:relative;
+padding:clamp(20px,2vw,60px) 0;
+background:linear-gradient(180deg,#f3fff3 0%,#ffffff 60%);
+}
+
+/* ===================================
+   CONTAINER
+=================================== */
+
+.container{
+max-width:clamp(1100px,92vw,1500px);
+margin-inline:auto;
+padding-inline:clamp(14px,3vw,40px);
+position:relative;
+}
+
+/* ===================================
+   HERO LAYOUT
+=================================== */
+
+.services-hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:clamp(30px,5vw,60px);
+margin-bottom:clamp(20px,4vw,40px);
+flex-wrap:wrap;
+}
+
+/* ===================================
+   LEFT TEXT
+=================================== */
+
+.services-text{
+max-width:560px;
+flex:1;
+}
+
+.services-title{
+font-size:clamp(28px,4vw,46px);
+font-weight:700;
+line-height:1.2;
+color:#111827;
+}
+
+.highlight{
+color:#269e20;
+}
+
+.old-devices{
+   background: rgb(255, 255, 43);
+/* background:linear-gradient(90deg,#fbffb0,#a8e6a3); */
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+font-weight:700;
+}
+
+.services-subtitle{
+margin-top:14px;
+font-size:clamp(14px,1.2vw,16px);
+color:#6b7280;
+line-height:1.6;
+}
+
+/* ===================================
+   BUTTON
+=================================== */
+
+.sell-btn{
+margin-top:22px;
+background:#269e20;
+color:#fff;
+border:none;
+border-radius:8px;
+padding:clamp(10px,1vw,12px) clamp(20px,2vw,26px);
+font-weight:600;
+font-size:clamp(14px,1vw,15px);
+cursor:pointer;
+transition:.25s ease;
+}
+
+.sell-btn:hover{
+background:#1e7f19;
+transform:translateY(-2px);
+}
+
+/* ===================================
+   HERO IMAGE
+=================================== */
+
+.services-image{
+display:flex;
+align-items:center;
+justify-content:center;
+flex:1;
+}
+
+.services-image img{
+width:clamp(240px,28vw,420px);
+max-width:100%;
+height:auto;
+border-radius:18px;
+transition:.35s ease;
+filter:drop-shadow(0 18px 40px rgba(0,0,0,0.12));
+animation:floatDevice 6s ease-in-out infinite;
+}
+
+.services-image img:hover{
+transform:scale(1.04);
+filter:drop-shadow(0 30px 60px rgba(0,0,0,0.18));
+}
+
+@keyframes floatDevice{
+0%{transform:translateY(0)}
+50%{transform:translateY(-12px)}
+100%{transform:translateY(0)}
+}
+
+/* ===================================
+   DEVICE TITLE
+=================================== */
+
+.device-title{
+text-align:center;
+margin-bottom:clamp(12px,2vw,18px);
+font-size:clamp(22px,2.5vw,30px);
+font-weight:600;
+color:#111827;
+}
+
+/* ===================================
+   DEVICE GRID
+=================================== */
+
+.services-container{
+padding-block:20px;
+display:grid;
+gap:22px;
+justify-items:center;
+
+/* Desktop / laptop auto layout */
+
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+}
+
+/* ===================================
+   MOBILE GRID (4 ITEMS PER ROW)
+=================================== */
+
+@media(max-width:600px){
+
+.services-container{
+grid-template-columns:repeat(4,1fr);
+gap:16px;
+}
+
+}
+
+/* ===================================
+   SMALL PHONES
+=================================== */
+
+@media(max-width:420px){
+
+.services-container{
+grid-template-columns:repeat(4,1fr);
+gap:12px;
+}
+
+}
+
+/* ===================================
+   SERVICE CARD
+=================================== */
+
+.service-card{
+width:100%;
+max-width:150px;
+text-align:center;
+cursor:pointer;
+transition:.28s cubic-bezier(.4,0,.2,1);
+}
+
+/* DEVICE BOX */
+
+.service-square{
+width:clamp(110px,9vw,140px);
+height:clamp(110px,9vw,140px);
+border-radius:18px;
+display:flex;
+align-items:center;
+justify-content:center;
+margin:auto;
+background:#fff;
+border:1px solid #e6e8ec;
+box-shadow:0 8px 20px rgba(0,0,0,.06);
+transition:.28s cubic-bezier(.4,0,.2,1);
+overflow:hidden;
+}
+
+.service-square img{
+width:80%;
+height:80%;
+object-fit:contain;
+transition:.3s ease;
+}
+
+.service-name{
+margin-top:12px;
+font-size:clamp(13px,1vw,15px);
+font-weight:600;
+color:#111827;
+}
+
+/* ===================================
+   MOBILE CARD SIZE
+=================================== */
+
+@media(max-width:600px){
+
+.service-square{
+width:70px;
+height:70px;
+}
+
+.service-name{
+font-size:11px;
+}
+
+}
+
+/* ===================================
+   HOVER EFFECT
+=================================== */
+
+@media(hover:hover){
+
+.service-card:hover{
+transform:translateY(-6px);
+}
+
+.service-card:hover .service-square{
+border-color:#269e20;
+transform:translateY(-6px) scale(1.05);
+box-shadow:
+0 18px 40px rgba(38,158,32,.25),
+0 8px 18px rgba(0,0,0,.12);
+}
+
+.service-card:hover img{
+transform:scale(1.1);
+}
+
+.service-card:hover .service-name{
+color:#269e20;
+}
+
+}
+
+/* ===================================
+   ACTIVE STATE
+=================================== */
+
+.service-card.active .service-square{
+border:2px solid #269e20;
+box-shadow:
+0 0 0 3px rgba(38,158,32,.18),
+0 10px 30px rgba(38,158,32,.25);
+}
+
+.service-card.active .service-name{
+color:#269e20;
+font-weight:700;
+}
+
+/* ===================================
+   PROCESS STEPS
+=================================== */
+
+.services-steps{
+display:flex;
+gap:clamp(12px,2vw,16px);
+align-items:center;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.step-box{
+width:clamp(120px,14vw,130px);
+padding:clamp(12px,2vw,14px);
+background:#fff;
+border-radius:12px;
+border:1px solid #e6e8ec;
+box-shadow:0 6px 18px rgba(0,0,0,0.06);
+text-align:center;
+transition:.25s ease;
+}
+
+.step-box img{
+width:clamp(40px,4vw,50px);
+margin-bottom:8px;
+}
+
+.step-box h4{
+font-size:clamp(12px,1vw,13px);
+font-weight:600;
+margin-bottom:4px;
+}
+
+.step-box p{
+font-size:clamp(10px,0.9vw,11px);
+color:#6b7280;
+}
+
+.step-box:hover{
+transform:translateY(-4px);
+border-color:#269e20;
+box-shadow:0 12px 28px rgba(38,158,32,.18);
+}
+
+.step-arrow{
+font-size:clamp(18px,2vw,22px);
+color:#269e20;
+font-weight:600;
+display:flex;
+align-items:center;
+}
+
+.process-heading{
+text-align:center;
+font-size:clamp(20px,2.5vw,25px);
+font-weight:700;
+margin-bottom:15px;
+}
+
+/* ===================================
+   MOBILE LAYOUT
+=================================== */
+
+@media(max-width:768px){
+
+.services-hero{
+flex-direction:column;
+text-align:center;
+}
+
+.services-image img{
+width:260px;
+}
+
+/* hide steps */
+
+.services-steps{
+display:none;
+}
+
+.process-heading{
+display:none;
+}
+
+}
+
+/* ===================================
+   SMALL PHONES
+=================================== */
+
+@media(max-width:420px){
+
+.services-title{
+font-size:26px;
+}
+
+.services-image img{
+width:220px;
+}
+
+}
+
+/* ===================================
+   LINK RESET
+=================================== */
+
+.service-card,
+.service-card:link,
+.service-card:visited,
+.service-card:hover,
+.service-card:active{
+text-decoration:none;
+color:inherit;
+}

@@ -1,0 +1,62 @@
+/* ===============================
+   MOBILE BRANDS CARD
+================================ */
+
+.mobile-brands-card{
+    background:#ffffff;
+    border-radius:18px;
+    height:180px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    cursor:pointer;
+
+    transition:all 0.25s ease;
+}
+
+
+/* 🔥 Premium Hover Effect */
+.mobile-brands-card:hover{
+    transform:translateY(-8px);
+    background:#ffffff;
+    box-shadow:0 18px 40px rgba(0,0,0,0.08);
+}
+
+
+/* ===============================
+   LOGO BOX
+================================ */
+
+.mobile-brands-logo-box{
+    height:70px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+
+/* Logo sizing is VERY important */
+.mobile-brands-logo{
+    max-width:95px;
+    max-height:55px;
+    object-fit:contain;
+}
+
+
+/* ===============================
+   BRAND NAME
+================================ */
+
+.mobile-brands-title{
+    margin-top:14px;
+
+    font-size:15px;
+    font-weight:600;
+    color:#222;
+
+    letter-spacing:0.3px;
+}

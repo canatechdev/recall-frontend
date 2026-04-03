@@ -1,0 +1,180 @@
+/* ===============================
+   VARIANT CARD
+================================ */
+
+.variant-card{
+display:flex;
+align-items:center;
+gap:12px;
+
+padding:14px 16px;
+
+border-radius:12px;
+border:1px solid #e5e7eb;
+background:#ffffff;
+
+cursor:pointer;
+transition:all .25s ease;
+
+font-size:14px;
+font-weight:600;
+color:#1f2937;
+
+width:100%;
+}
+
+/* HOVER */
+
+.variant-card:hover{
+border-color:#22c55e;
+box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* ACTIVE */
+
+.variant-card.active{
+border:2px solid #16a34a;
+background:#f0fdf4;
+color:#065f46;
+}
+
+/* ===============================
+   RADIO CIRCLE
+================================ */
+
+.variant-radio{
+display:flex;
+align-items:center;
+justify-content:center;
+flex-shrink:0;
+}
+
+.radio-circle{
+width:18px;
+height:18px;
+border-radius:50%;
+border:2px solid #cbd5e1;
+position:relative;
+}
+
+/* ACTIVE RADIO */
+
+.variant-card.active .radio-circle{
+border-color:#16a34a;
+}
+
+.variant-card.active .radio-circle::after{
+content:"";
+width:8px;
+height:8px;
+background:#16a34a;
+border-radius:50%;
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%, -50%);
+}
+
+/* ===============================
+   TEXT
+================================ */
+
+.variant-name{
+letter-spacing:.2px;
+word-break:break-word;
+}
+
+/* ===============================
+   LARGE DESKTOP
+================================ */
+
+@media (min-width:1200px){
+
+.variant-card{
+padding:16px 20px;
+font-size:15px;
+gap:14px;
+}
+
+.radio-circle{
+width:20px;
+height:20px;
+}
+
+}
+
+/* ===============================
+   LAPTOP
+================================ */
+
+@media (max-width:1199px){
+
+.variant-card{
+padding:14px 16px;
+font-size:14px;
+}
+
+}
+
+/* ===============================
+   TABLET
+================================ */
+
+@media (max-width:768px){
+
+.variant-card{
+padding:13px 14px;
+font-size:13.5px;
+gap:10px;
+}
+
+.radio-circle{
+width:17px;
+height:17px;
+}
+
+}
+
+/* ===============================
+   MOBILE
+================================ */
+
+@media (max-width:480px){
+
+.variant-card{
+padding:12px;
+font-size:13px;
+gap:8px;
+border-radius:10px;
+}
+
+.radio-circle{
+width:16px;
+height:16px;
+}
+
+.variant-card.active .radio-circle::after{
+width:7px;
+height:7px;
+}
+
+}
+
+/* ===============================
+   SMALL MOBILE
+================================ */
+
+@media (max-width:360px){
+
+.variant-card{
+padding:10px;
+font-size:12.5px;
+gap:6px;
+}
+
+.radio-circle{
+width:15px;
+height:15px;
+}
+
+}

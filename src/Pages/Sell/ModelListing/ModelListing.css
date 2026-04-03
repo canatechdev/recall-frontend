@@ -1,0 +1,201 @@
+/* =================================
+MODEL HEADER ROW
+================================ */
+
+.model-header{
+display:flex;
+align-items:center;
+justify-content:space-between;
+margin-bottom:22px;
+flex-wrap:wrap;
+gap:10px;
+}
+
+
+/* =================================
+TITLE
+================================ */
+
+.section-title{
+font-size:18px;
+font-weight:600;
+color:#1f2937;
+letter-spacing:.3px;
+padding-left:150px;
+}
+
+
+/* =================================
+FILTER WRAPPER
+================================ */
+
+.series-filter{
+display:flex;
+align-items:center;
+padding-right:150px;
+}
+
+
+/* =================================
+DROPDOWN
+================================ */
+
+.series-dropdown{
+appearance:none;
+padding:10px 16px;
+font-size:14px;
+font-weight:500;
+border-radius:10px;
+border:1px solid #d1d5db;
+background:#f9fafb;
+cursor:pointer;
+min-width:180px;
+transition:all .2s ease;
+}
+
+.series-dropdown:hover{
+background:#ffffff;
+border-color:#2563eb;
+}
+
+
+/* =================================
+LAPTOP
+================================ */
+
+@media (max-width:1200px){
+
+.section-title{
+padding-left:120px;
+}
+
+.series-filter{
+padding-right:120px;
+}
+
+}
+
+
+/* =================================
+TABLET
+================================ */
+
+@media (max-width:1024px){
+
+.section-title{
+padding-left:42px;
+}
+
+.series-filter{
+padding-right:42px;
+}
+
+}
+
+
+/* =================================
+SMALL TABLET
+================================ */
+
+@media (max-width:768px){
+
+.section-title{
+padding-left:62px;
+font-size:17px;
+}
+
+.series-filter{
+padding-right:62px;
+}
+
+}
+
+
+/* =================================
+LARGE MOBILE
+================================ */
+
+@media (max-width:600px){
+
+.section-title{
+padding-left:30px;
+font-size:16px;
+}
+
+.series-filter{
+padding-right:30px;
+}
+
+.series-dropdown{
+min-width:150px;
+}
+
+}
+
+
+/* =================================
+MOBILE
+================================ */
+
+@media (max-width:480px){
+
+.section-title{
+padding-left:10px;
+font-size:15px;
+}
+
+.series-filter{
+padding-right:10px;
+}
+
+.series-dropdown{
+min-width:130px;
+font-size:13px;
+padding:8px 14px;
+}
+
+}
+
+
+/* =================================
+SMALL MOBILE
+================================ */
+
+@media (max-width:360px){
+
+.section-title{
+padding-left:6px;
+font-size:14px;
+}
+
+.series-filter{
+padding-right:6px;
+}
+
+.series-dropdown{
+min-width:110px;
+}
+
+}
+
+
+/* =================================
+EXTRA SMALL (320px devices)
+================================ */
+
+@media (max-width:320px){
+
+.section-title{
+padding-left:4px;
+font-size:13px;
+}
+
+.series-filter{
+padding-right:4px;
+}
+
+.series-dropdown{
+min-width:100px;
+}
+
+}

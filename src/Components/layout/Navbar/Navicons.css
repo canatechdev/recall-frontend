@@ -1,0 +1,277 @@
+/* ==============================
+   NAV ICONS WRAPPER
+============================== */
+
+
+/* =====================================
+   ICONS
+=====================================*/
+
+.nav-icons{
+  display:flex;
+  align-items:center;
+  gap:22px;
+  font-size:22px;
+}
+.nav-icons svg{
+  cursor:pointer;
+}
+.nav-icons svg{
+  cursor:pointer;
+  transition:.2s;
+}
+
+.nav-icons svg:hover{
+  color:#269e20;
+  transform:scale(1.1);
+}
+
+.nav-icons{
+  display:flex;
+  align-items:center;
+  gap:22px;
+  font-size:22px;
+}
+
+/* ==============================
+   ICON BUTTON RESET
+============================== */
+
+.nav-icons button,
+.nav-icons a{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:none;
+  border:none;
+  cursor:pointer;
+  color:inherit;
+  padding:6px;
+  border-radius:8px;
+  transition:.2s;
+  font-size:15px;
+}
+
+/* ==============================
+   HOVER EFFECT
+============================== */
+
+.nav-icons button:hover,
+.nav-icons a:hover{
+  background:#f3f4f6;
+  color:#111;
+  transform:scale(1.05);
+}
+
+/* ==============================
+   USER ICON WRAPPER
+============================== */
+
+.nav-user-wrapper{
+  position:relative;
+}
+
+/* ==============================
+   MOBILE SEARCH ICON
+============================== */
+
+.mobile-search-icon{
+  display:none;
+}
+
+/* ==============================
+   TABLET ADJUSTMENT
+============================== */
+
+@media(max-width:1024px){
+
+  .nav-icons{
+    gap:16px;
+    font-size:20px;
+  }
+
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media(max-width:768px){
+
+  .nav-icons{
+    gap:14px;
+    font-size:20px;
+  }
+
+  .mobile-search-icon{
+    display:flex;
+  }
+
+}
+
+/* ==============================
+   SMALL PHONES
+============================== */
+
+@media(max-width:480px){
+
+  .nav-icons{
+    gap:12px;
+    font-size:18px;
+  }
+
+}
+/* ==============================
+   USER DROPDOWN POPUP
+============================== */
+
+.user-dropdown{
+  position:absolute;
+  top:48px;
+  right:0;
+  width:200px;
+  background:#fff;
+  border-radius:14px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.14);
+  padding:12px;
+  display:flex;
+  flex-direction:column;
+  z-index:3000;
+  border:1px solid #eee;
+  animation:userFade .18s ease;
+}
+
+/* dropdown animation */
+@keyframes userFade{
+  from{
+    opacity:0;
+    transform:translateY(-8px) scale(.98);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0) scale(1);
+  }
+}
+
+/* user name / email */
+.user-header{
+  font-weight:600;
+  padding:8px 10px;
+  font-size:14px;
+  color:#222;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+/* divider line */
+.divider{
+  height:1px;
+  background:#eee;
+  margin:8px 0;
+}
+
+/* dropdown links */
+.user-dropdown a{
+  padding:10px;
+  border-radius:10px;
+  text-decoration:none;
+  color:#333;
+  font-size:14px;
+  transition:.15s ease;
+}
+
+.user-dropdown a:hover{
+  background:#f3f4f6;
+}
+
+/* logout button */
+.logout-btn{
+  padding:10px;
+  border:none;
+  background:#fff;
+  text-align:left;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:14px;
+  transition:.15s ease;
+}
+
+.logout-btn:hover{
+  background:#ffeaea;
+  color:#d00;
+}
+
+/* mobile safety fix */
+@media(max-width:480px){
+
+  .user-dropdown{
+    right:-6px;
+    width:185px;
+  }
+
+}
+/* ==============================
+   USER AVATAR CIRCLE
+============================== */
+
+.avatar-btn{
+  background:none;
+  border:none;
+  padding:0;
+  cursor:pointer;
+}
+
+.avatar-circle{
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  background:#269e20;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:600;
+  font-size:14px;
+  transition:.2s;
+}
+
+.avatar-circle:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 0 3px rgba(38,158,32,0.15);
+}/* ==============================
+   AVATAR WITH NAME
+============================== */
+
+.avatar-btn{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  background:none;
+  border:none;
+  cursor:pointer;
+  padding:4px 6px;
+  border-radius:10px;
+  transition:.2s;
+}
+
+.avatar-btn:hover{
+  background:#f3f4f6;
+}
+
+.avatar-name{
+  font-size:14px;
+  font-weight:500;
+  color:#222;
+  max-width:90px;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+/* hide name on mobile to save space */
+@media(max-width:768px){
+  .avatar-name{
+    display:none;
+  }
+}
